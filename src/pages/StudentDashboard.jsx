@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import {
     Search, BookOpen, Clock, Star, Play, Menu, X,
-    ChevronRight, Bell, User, Layout, Book, Heart, TrendingUp, BookOpen, Award,
+    ChevronRight, Bell, User, Layout, Book, Heart, TrendingUp, Award,
     Settings, LogOut, Video, Activity, Target, Download, Edit3, Camera
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
